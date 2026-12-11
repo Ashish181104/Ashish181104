@@ -1,149 +1,124 @@
-# 👋 Hi, I'm Ashish Kumar Kashyap
-
-<div align="center">
+# Ashish Kumar Kashyap
 
 ### Electronics & Communication Engineering | MNNIT Allahabad
 
-**RTL Design • FPGA • Digital Systems • VLSI • Embedded Systems**
+**RTL Design · FPGA Engineering · Analog & Digital VLSI · Embedded Systems**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00A8FF&center=true&vCenter=true&width=750&lines=RTL+Design+%26+Verification;Verilog+HDL+%7C+FPGA+Architecture;CMOS+VLSI+%26+Memory+Design;Analog+%26+Mixed+Signal+Circuits;Embedded+Systems+%26+ARM7" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ashish181104-181717?style=for-the-badge&logo=github)](https://github.com/Ashish181104)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ashish-kumar-kashyap-6a013b317/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:kashyapashish181104@gmail.com)
-
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-I'm an Electronics and Communication Engineering student at **MNNIT Allahabad**, interested in designing and developing digital hardware, FPGA architectures, CMOS circuits and embedded systems.
-
-I enjoy translating hardware concepts into practical implementations through modular RTL design, circuit simulation and functional verification.
-
-**Areas of Interest**
-- RTL Design and Verification
-- FPGA and Digital System Design
-- Analog & Digital VLSI
-- CMOS Memory Architectures
-- Computer Architecture
-- Embedded Systems
+\<p align="left">
+&#x20; \<a href="[https://github.com/Ashish181104](https://github.com/Ashish181104)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/ashish-kumar-kashyap-6a013b317/](https://www.linkedin.com/in/ashish-kumar-kashyap-6a013b317/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:kashyapashish181104\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-555555?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-555555?style=flat-square\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## ⚡ Technical Skills
+## PROFILE
 
-**Hardware & RTL**
+Electronics and Communication Engineering student at **MNNIT Allahabad**, focused on hardware design and implementation across digital RTL, FPGA systems, CMOS VLSI and embedded platforms.
 
-![Verilog](https://img.shields.io/badge/Verilog%20HDL-FF6600?style=for-the-badge)
-![RTL](https://img.shields.io/badge/RTL%20Design-00599C?style=for-the-badge)
-![FPGA](https://img.shields.io/badge/FPGA-1565C0?style=for-the-badge)
-![Digital Design](https://img.shields.io/badge/Digital%20Design-00897B?style=for-the-badge)
+Experienced in developing synthesizable Verilog architectures, transistor-level CMOS circuits, memory systems and microcontroller-based applications. Interested in building efficient, reliable hardware through structured design, simulation and verification.
 
-**VLSI & EDA Tools**
+## TECHNICAL EXPERTISE
 
-![Cadence](https://img.shields.io/badge/Cadence%20Virtuoso-6A1B9A?style=for-the-badge)
-![Spectre](https://img.shields.io/badge/Spectre-3949AB?style=for-the-badge)
-![ngspice](https://img.shields.io/badge/ngspice-455A64?style=for-the-badge)
-![Vivado](https://img.shields.io/badge/Xilinx%20Vivado-EF2B2D?style=for-the-badge)
-
-**Programming & Embedded**
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded%20C-283593?style=for-the-badge)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![Proteus](https://img.shields.io/badge/Proteus-1565C0?style=for-the-badge)
+| Domain                    | Technologies and Concepts                           |
+| ------------------------- | --------------------------------------------------- |
+| **RTL & Digital Design**  | Verilog HDL, FSM, Digital Logic, RTL Verification   |
+| **FPGA & Architecture**   | Xilinx Vivado, Memory Inference, CDC, Synchronizers |
+| **Analog & Digital VLSI** | CMOS Design, SAR ADC, SRAM, SNM Analysis            |
+| **EDA & Simulation**      | Cadence Virtuoso, Spectre, ngspice                  |
+| **Embedded Systems**      | Embedded C, ARM7TDMI, LPC2138, SPI                  |
+| **Programming**           | C, MATLAB, Verilog-2005                             |
 
 ---
 
-# 🚀 Projects
+## SELECTED ENGINEERING PROJECTS
 
-### 🔬 1. 6-bit SAR ADC – 90nm CMOS
-**Analog VLSI | Cadence Virtuoso | GPDK090**
+### 01. LPC2138 SPI EEPROM Motor Controller
 
-Designed and simulated a transistor-level 6-bit, 1 MS/s SAR ADC, achieving 37.42 dB SNDR, 5.92-bit ENOB and 1.32 µW power consumption across process corners.
+`Embedded C` `ARM7TDMI` `SPI` `EEPROM` `Proteus`
 
-[![Repository](https://img.shields.io/badge/GitHub-View%20Project-blue?style=flat-square&logo=github)](https://github.com/Ashish181104/6bit-SAR-ADC-gpdk090)
+Developed bare-metal firmware for storing and retrieving motor profiles through SPI EEPROM, with DC motor control using an L293D driver.
 
-### 🧠 2. 6T CMOS SRAM Cell
-**CMOS VLSI | Cadence Virtuoso | GPDK090**
+[Repository →](https://github.com/Ashish181104/lpc2138-spi-eeprom-motor-controller)
 
-Designed and simulated a 6T SRAM cell with Read, Write and Hold verification, including butterfly curve and Static Noise Margin analysis.
+### 02. 6-bit SAR ADC – 90nm CMOS
 
-[![Repository](https://img.shields.io/badge/GitHub-View%20Project-blue?style=flat-square&logo=github)](https://github.com/Ashish181104/6T-CMOS-SRAM-gpdk090)
+`Analog VLSI` `Cadence Virtuoso` `GPDK090` `Spectre`
 
-### 🔐 3. SHA-256 File Integrity Checker
-**Verilog-2005 | RTL Design | Cryptographic Hardware**
+Designed and simulated a transistor-level 6-bit, 1 MS/s SAR ADC, achieving 37.42 dB SNDR, 5.92-bit ENOB and 1.32 µW total power across process corners.
 
-Developed a hardware-based SHA-256 integrity checker with AXI4-Stream input, streaming padding, iterative 64-round compression and 256-bit digest comparison.
+[Repository →](https://github.com/Ashish181104/6bit-SAR-ADC-gpdk090) · Private repository
 
-[![Repository](https://img.shields.io/badge/GitHub-View%20Project-blue?style=flat-square&logo=github)](https://github.com/Ashish181104/sha256-file-integrity-checker)
+### 03. 6T CMOS SRAM Cell – 90nm
 
-### ⚙️ 4. LPC2138 SPI EEPROM Motor Controller
-**Embedded C | ARM7TDMI | SPI | Proteus**
+`CMOS VLSI` `Cadence Virtuoso` `Spectre` `Memory Design`
 
-Developed bare-metal firmware for storing motor profiles in SPI EEPROM and controlling a DC motor through an L293D driver.
+Designed and simulated a 6T SRAM cell with Read, Write and Hold verification, including butterfly curve generation and Static Noise Margin analysis.
 
-[![Repository](https://img.shields.io/badge/GitHub-View%20Project-blue?style=flat-square&logo=github)](https://github.com/Ashish181104/lpc2138-spi-eeprom-motor-controller)
+[Repository →](https://github.com/Ashish181104/6T-CMOS-SRAM-gpdk090)
 
-### 🔷 5. Industrial Dual-Port RAM
-**Verilog RTL | FPGA | Memory Architecture**
+### 04. SHA-256 File Integrity Checker
 
-Designed an asynchronous dual-port RAM subsystem featuring independent clock domains, CDC synchronizers, collision detection and AXI-style handshake logic.
+`Verilog-2005` `Cryptographic Hardware` `AXI4-Stream` `FIPS 180-4`
 
-[![Repository](https://img.shields.io/badge/GitHub-View%20Project-blue?style=flat-square&logo=github)](https://github.com/Ashish181104/Dual-port-ram)
+Developed a hardware-based SHA-256 integrity checker featuring streaming message padding, an iterative 64-round compression core and 256-bit digest comparison.
 
-### 🔗 6. AMBA AHB Interconnect
-**Verilog HDL | Bus Architecture | FPGA**
+[Repository →](https://github.com/Ashish181104/sha256-file-integrity-checker) · Private repository
 
-Implemented a single-master, four-slave AHB-inspired interconnect with FSM-based control, address decoding, multiplexing and memory-mapped slave interfaces.
+### 05. Asynchronous Dual-Port RAM
 
-[![Repository](https://img.shields.io/badge/GitHub-View%20Project-blue?style=flat-square&logo=github)](https://github.com/Ashish181104/AMBA-AHB-Single-Master-4-Slave-Interconnect)
+`Verilog HDL` `FPGA` `CDC` `Memory Architecture`
 
-### 🚦 7. Traffic Light Controller
-**Verilog HDL | FSM | Xilinx Vivado**
+Designed an industrial-style dual-port RAM subsystem with independent clock domains, CDC synchronizers, collision detection and AXI-style handshake logic.
+
+[Repository →](https://github.com/Ashish181104/Dual-port-ram)
+
+### 06. AMBA AHB Single-Master Four-Slave Interconnect
+
+`Verilog HDL` `AMBA AHB` `FSM` `FPGA`
+
+Implemented a single-master, four-slave AHB-inspired interconnect with address decoding, data multiplexing, memory-mapped slaves and testbench verification.
+
+[Repository →](https://github.com/Ashish181104/AMBA-AHB-Single-Master-4-Slave-Interconnect)
+
+### 07. Traffic Light Controller
+
+`Verilog HDL` `FSM` `Xilinx Vivado`
 
 Designed an FSM-based traffic light controller with timing control and functional simulation.
 
-[![Repository](https://img.shields.io/badge/GitHub-View%20Project-blue?style=flat-square&logo=github)](https://github.com/Ashish181104/Traffic-Light-controller)
+[Repository →](https://github.com/Ashish181104/Traffic-Light-controller)
 
 ---
 
-## 📊 GitHub Statistics
+## DEVELOPMENT TOOLS
 
-<div align="center">
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=c,matlab,github](https://skillicons.dev/icons?i=c,matlab,github)" />   \<img src="[https://img.shields.io/badge/Verilog-FF6600?style=flat-square](https://img.shields.io/badge/Verilog-FF6600?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Vivado-EF2B2D?style=flat-square](https://img.shields.io/badge/Vivado-EF2B2D?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Cadence-6A1B9A?style=flat-square](https://img.shields.io/badge/Cadence-6A1B9A?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Proteus-1565C0?style=flat-square](https://img.shields.io/badge/Proteus-1565C0?style=flat-square)" /> \</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ashish181104&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+## CURRENT FOCUS
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashish181104&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Ashish181104&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🎯 Currently Exploring
-
-- Advanced RTL design and verification
-- FPGA-based digital architectures
-- CMOS analog and memory circuit design
-- Hardware implementation of cryptographic algorithms
-- Embedded hardware and microcontroller systems
+- Advanced RTL design and functional verification
+- FPGA-based digital hardware architectures
+- CMOS memory and analog circuit design
+- Cryptographic hardware implementation
+- Embedded hardware and microcontroller development
 
 ---
 
-## 🤝 Let's Connect
+## CONNECT
 
-Open to opportunities and collaborations in **RTL Design, VLSI, FPGA Development, Digital Hardware and Embedded Systems**.
+Interested in opportunities and collaborations in **RTL Design, VLSI, FPGA Engineering and Embedded Systems**.
 
-<div align="center">
+\<p align="left">
+&#x20; \<a href="[https://github.com/Ashish181104](https://github.com/Ashish181104)">GitHub\</a> ·
+&#x20; \<a href="[https://www.linkedin.com/in/ashish-kumar-kashyap-6a013b317/](https://www.linkedin.com/in/ashish-kumar-kashyap-6a013b317/)">LinkedIn\</a> ·
+&#x20; \<a href="mailto\:kashyapashish181104\@gmail.com">Email\</a>
+\</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ashish181104-181717?style=for-the-badge&logo=github)](https://github.com/Ashish181104)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ashish-kumar-kashyap-6a013b317/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:kashyapashish181104@gmail.com)
-
-**Building efficient hardware, one block at a time.**
-
-</div>
+*Engineering hardware from transistor-level circuits to system-level architectures.*
