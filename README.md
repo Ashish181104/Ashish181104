@@ -4,7 +4,7 @@
 <!-- ===================================================================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=Ashish%20Kumar%20Kashyap&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=ECE%20%40%20MNNIT%20Allahabad%20%7C%20RTL%20Design%20%E2%80%A2%20VLSI%20%E2%80%A2%20FPGA%20%E2%80%A2%20Embedded&descSize=15&descAlignY=62&descColor=C9D1D9" width="100%" alt="Ashish Kumar Kashyap Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=210&section=header&text=Ashish%20Kumar%20Kashyap&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=ECE%20Undergraduate%20%40%20MNNIT%20Allahabad%20%7C%20RTL%20%E2%80%A2%20VLSI%20%E2%80%A2%20FPGA%20%E2%80%A2%20Embedded&descSize=16&descAlignY=62&descColor=C9D1D9" width="100%" alt="Ashish Kumar Kashyap Banner"/>
 </p>
 
 <p align="center">
@@ -20,18 +20,32 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Synthesizable+RTL+Design+%26+Verification+(Verilog-2005);90nm+CMOS+Mixed-Signal+%26+Memory+VLSI+(Cadence+Virtuoso);AMBA+Bus+Interconnects%2C+CDC+%26+Cryptographic+Hardware;Bare-Metal+ARM7TDMI+Firmware+%26+Peripheral+Drivers" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Synthesizable+RTL+Design+%26+Verification+(Verilog-2005);90nm+CMOS+Mixed-Signal+%26+Memory+VLSI+(Cadence+Virtuoso);AMBA+Bus+Interconnects%2C+CDC+%26+Cryptographic+Hardware;Bare-Metal+ARM7TDMI+Firmware+%26+Peripheral+Drivers" alt="Typing SVG"/>
 </p>
 
 ---
 
 ## 👨‍💻 Engineering Profile
 
-Electronics and Communication Engineering undergraduate at **Motilal Nehru National Institute of Technology (MNNIT), Allahabad**, designing hardware across the full abstraction stack—from **90nm transistor-level CMOS circuits** to **synthesizable FPGA/SoC RTL** and **bare-metal ARM firmware**.
+I am a B.Tech **Electronics and Communication Engineering** undergraduate at **Motilal Nehru National Institute of Technology (MNNIT), Allahabad**, focused on designing silicon-ready digital architectures, low-power CMOS circuits, and deterministic embedded firmware.
 
-* **RTL & Digital Verification:** Synthesizable Verilog-2005, multi-clock domain crossing (CDC), AMBA AHB interconnects, AXI4-Stream interfaces, and self-checking testbenches.
-* **Custom & Mixed-Signal VLSI:** Transistor-level schematic design, corner simulations, and SNDR/ENOB/SNM characterization in `GPDK090` using Cadence Virtuoso and Spectre.
-* **Embedded Systems:** Register-level bare-metal C drivers (SPI, PWM, Timers) for ARM7TDMI microcontrollers.
+My work spans the hardware abstraction stack—from **transistor-level 90nm CMOS design** to **synthesizable FPGA/SoC RTL** and **bare-metal ARM microcontroller interfacing**.
+
+* 🔹 **RTL & Digital Verification:** Synthesizable Verilog-2005 architectures, multi-clock domain crossing (CDC), AMBA AHB interconnects, AXI4-Stream datapaths, and self-checking testbenches.
+* 🔹 **Custom & Mixed-Signal VLSI:** Transistor-level schematic design, corner simulations, and SNDR/ENOB/SNM characterization in `GPDK090` using Cadence Virtuoso and Spectre.
+* 🔹 **FPGA Prototyping:** Synthesis, timing analysis, resource optimization, and waveform debugging in Xilinx Vivado.
+* 🔹 **Embedded Systems:** Register-level bare-metal C drivers (SPI, PWM, Timers) for ARM7TDMI microcontrollers and hardware-in-the-loop simulation.
+
+---
+
+## ⚙️ Hardware Design & Verification Workflow
+
+| Stage | Methodology & Deliverables |
+| :--- | :--- |
+| **1. Architecture & Spec** | Block diagrams, interface timing protocols (AMBA AHB, AXI4-Stream, SPI), FSM state transition tables, and PPA budgets. |
+| **2. Implementation** | Synthesizable Verilog-2005 RTL (non-blocking sequential / blocking combinational discipline) or transistor-level 90nm CMOS schematics. |
+| **3. Verification** | Self-checking Verilog testbenches, Python golden reference models, corner/Monte Carlo simulations (Spectre/ngspice), and waveform analysis. |
+| **4. Characterization** | Power, Performance, and Area (PPA) evaluation—extracting SNDR, ENOB, Static Noise Margin (SNM), and timing closure metrics. |
 
 ---
 
@@ -39,10 +53,11 @@ Electronics and Communication Engineering undergraduate at **Motilal Nehru Natio
 
 | Domain | Languages, Protocols & EDA Tools |
 | :--- | :--- |
-| **HDL & Digital Design** | ![Verilog-2005](https://img.shields.io/badge/Verilog--2005-007ACC?style=flat-square) ![RTL Design](https://img.shields.io/badge/RTL_Design-1F6FEB?style=flat-square) ![CDC](https://img.shields.io/badge/Multi--Clock_CDC-238636?style=flat-square) ![FSM](https://img.shields.io/badge/FSM_Design-0969DA?style=flat-square) ![Verification](https://img.shields.io/badge/Testbench_Verification-8250DF?style=flat-square) |
+| **HDL & Digital Design** | ![Verilog-2005](https://img.shields.io/badge/Verilog--2005-007ACC?style=flat-square) ![RTL Design](https://img.shields.io/badge/RTL_Design-1F6FEB?style=flat-square) ![CDC](https://img.shields.io/badge/Multi--Clock_CDC-238636?style=flat-square) ![FSM](https://img.shields.io/badge/FSM_Design-0969DA?style=flat-square) ![Verification](https://img.shields.io/badge/Self--Checking_Testbenches-8250DF?style=flat-square) |
 | **Protocols & Standards** | ![AMBA AHB](https://img.shields.io/badge/AMBA_AHB-00599C?style=flat-square) ![AXI4-Stream](https://img.shields.io/badge/AXI4--Stream-1F6FEB?style=flat-square) ![SPI](https://img.shields.io/badge/SPI-238636?style=flat-square) ![SHA-256](https://img.shields.io/badge/FIPS_180--4_SHA--256-8957E5?style=flat-square) |
 | **VLSI & FPGA EDA** | ![Cadence Virtuoso](https://img.shields.io/badge/Cadence_Virtuoso-ED1C24?style=flat-square) ![Spectre](https://img.shields.io/badge/Spectre-CC0000?style=flat-square) ![ngspice](https://img.shields.io/badge/ngspice-555555?style=flat-square) ![GPDK090](https://img.shields.io/badge/90nm_GPDK090-6E40C9?style=flat-square) ![Xilinx Vivado](https://img.shields.io/badge/Xilinx_Vivado-E01F27?style=flat-square) |
-| **Embedded & Scripting** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Embedded C](https://img.shields.io/badge/Embedded_C-283593?style=flat-square) ![ARM7TDMI](https://img.shields.io/badge/ARM7TDMI-0091BD?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square) ![Proteus](https://img.shields.io/badge/Proteus-008080?style=flat-square) |
+| **Embedded & Scripting** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Embedded C](https://img.shields.io/badge/Embedded_C-283593?style=flat-square) ![ARM7TDMI](https://img.shields.io/badge/ARM7TDMI-0091BD?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square) ![Proteus](https://img.shields.io/badge/Proteus_VSM-008080?style=flat-square) |
+| **Dev Environment** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 ---
 
@@ -61,59 +76,80 @@ Electronics and Communication Engineering undergraduate at **Motilal Nehru Natio
 <details>
 <summary><b>📂 Click to expand detailed architectural breakdowns</b></summary>
 
-#### 1. 🔬 6-Bit SAR ADC — 90nm CMOS *(Private)*
+#### 1. 🔬 6-Bit SAR ADC — 90nm CMOS *(Private Repository)*
 * Designed a transistor-level 6-bit Successive Approximation Register ADC in `GPDK090` operating at **1 MS/s**.
-* Verified **37.42 dB SNDR**, **5.92-bit ENOB**, and **1.32 µW** total power consumption across process corners in Spectre/ngspice.
+* Achieved **37.42 dB SNDR**, **5.92-bit ENOB**, and **1.32 µW** total power consumption verified across process corners using Spectre and ngspice.
 
-#### 2. 🔐 SHA-256 File Integrity Checker *(Private)*
-* Architected a hardware SHA-256 engine with streaming AXI4-Stream input, automated FIPS 180-4 padding, and an iterative 64-round compression datapath.
-* Validated 256-bit digest outputs against Python golden reference models.
+#### 2. 🔐 Hardware SHA-256 File Integrity Accelerator *(Private Repository)*
+* Architected a streaming hardware SHA-256 engine in Verilog-2005 featuring automated **FIPS 180-4** message padding and an iterative 64-round compression datapath.
+* Integrated **AXI4-Stream** handshaking and a 256-bit digest comparator validated against Python golden reference vectors.
 
 #### 3. 🔗 AMBA AHB Single-Master Four-Slave Interconnect — [View Repository](https://github.com/Ashish181104/AMBA-AHB-Single-Master-4-Slave-Interconnect)
-* Implemented an AHB-inspired interconnect with address decoding, slave response/read-data multiplexing, and FSM-based transfer control verified via Verilog testbenches.
+* Implemented an AMBA AHB-inspired bus interconnect supporting one master and four memory-mapped slaves.
+* Built address decoding, read-data and response multiplexing, and FSM-based transfer control verified via self-checking Verilog testbenches.
 
 #### 4. 🔷 Asynchronous Dual-Port RAM — [View Repository](https://github.com/Ashish181104/Dual-port-ram)
-* Engineered a multi-clock dual-port RAM featuring clock-domain synchronization, same-address collision detection, and AXI-style handshake flow control.
+* Engineered a dual-port memory subsystem operating across independent read and write clock domains with 2-FF synchronizers.
+* Incorporated simultaneous same-address collision detection and AXI-style `valid/ready` handshake flow control.
 
-#### 5. 🧠 6T CMOS SRAM Cell (90nm) — [View Repository](https://github.com/Ashish181104/6T-CMOS-SRAM-gpdk090)
-* Sized and simulated a 6T SRAM cell in Cadence Virtuoso; verified Read, Write, and Hold margins via butterfly curve Static Noise Margin (SNM) analysis.
+#### 5. 🧠 6T CMOS SRAM Bitcell Characterization (90nm) — [View Repository](https://github.com/Ashish181104/6T-CMOS-SRAM-gpdk090)
+* Sized and simulated a 6-transistor SRAM cell in Cadence Virtuoso (`GPDK090`) for Read stability, Write-ability, and Hold retention.
+* Extracted butterfly curves to evaluate Read and Hold Static Noise Margin (SNM).
 
 #### 6. ⚙️ LPC2138 SPI EEPROM Motor Controller — [View Repository](https://github.com/Ashish181104/lpc2138-spi-eeprom-motor-controller)
-* Built bare-metal Embedded C firmware for SPI EEPROM profile storage/retrieval and L293D DC motor control, simulated in Proteus.
+* Developed bare-metal Embedded C firmware on ARM7TDMI (`LPC2138`) for non-volatile motor profile storage and retrieval over SPI EEPROM.
+* Integrated DC motor actuation through an L293D H-bridge driver and verified full system behavior in Proteus VSM.
 
-#### 7. 🚦 Traffic Light Controller — [View Repository](https://github.com/Ashish181104/Traffic-Light-controller)
-* Implemented an FSM-based traffic light controller with timing control and functional waveform verification in Xilinx Vivado.
+#### 7. 🚦 Parameterized Traffic Light Controller — [View Repository](https://github.com/Ashish181104/Traffic-Light-controller)
+* Designed a deterministic FSM-based traffic light controller with programmable phase timers and full functional waveform verification in Xilinx Vivado.
 
 </details>
+
+---
+
+## 📚 Core Academic & Silicon Foundations
+
+* **VLSI & Semiconductor Physics:** CMOS inverter dynamics, static/dynamic power dissipation, transistor sizing, SRAM/DRAM arrays, and mixed-signal data converters.
+* **Digital & Computer Architecture:** Pipelined datapaths, AMBA bus hierarchy (AHB, APB, AXI), clock-domain crossing (CDC), metastability mitigation, and ARM processor architecture (CPSR, pipelining, interrupts).
+* **Embedded & Communications:** Bare-metal C, bit-manipulation & register-level drivers, SPI/UART protocols, and optical fiber communication fundamentals.
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Ashish181104&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ashish181104&layout=compact&theme=transparent&hide_border=true" alt="Top Languages"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=Ashish181104&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ashish181104&layout=compact&theme=transparent&hide_border=true" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ashish181104&theme=transparent&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Ashish181104&theme=transparent&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashish181104&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ashish181104&theme=github_dark" alt="Contribution Activity Graph"/>
 </p>
 
 ---
 
-## 🎯 Current Technical Focus
+## 🎯 Current Focus & Open Collaborations
 
-* **RTL & Verification:** SystemVerilog assertions (SVA), AHB/APB protocol bridges, and pipelined datapath design.
+* **RTL & Verification:** SystemVerilog assertions (SVA), AHB-to-APB protocol bridges, and pipelined datapath optimization.
 * **VLSI & FPGA:** Low-power CMOS blocks, static timing closure, and hardware cryptographic accelerators.
+* **Open To:** Summer Internships, Research Collaborations, and Engineering Roles in **RTL Design, Design Verification, VLSI, FPGA Engineering, and Embedded Systems**.
+
+<p align="center">
+  <a href="https://github.com/Ashish181104">GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/ashish-kumar-kashyap-6a013b317/">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="mailto:kashyapashish181104@gmail.com">Email</a>
+</p>
 
 <p align="center">
   <b>⚡ Engineering hardware from transistor-level physics to system-level architectures.</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=100&section=footer" width="100%" alt="Footer Wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=110&section=footer" width="100%" alt="Footer Wave"/>
 </p>
