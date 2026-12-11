@@ -20,9 +20,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Synthesizable+RTL+Design+%26+Verification+(Verilog-2005);90nm+CMOS+Mixed-Signal+%26+Memory+VLSI+(Cadence+Virtuoso);AMBA+Bus+Interconnects%2C+CDC+%26+Cryptographic+Hardware;Bare-Metal+ARM7TDMI+Firmware+%26+Peripheral+Drivers" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Electronics+%26+Communication+Engineering+Student;Building+hardware+from+transistors+to+full+systems;Curious+learner%2C+problem+solver+%26+chip+enthusiast;Turning+ideas+into+working+digital+circuits" alt="Typing SVG"/>
 </p>
-
 ---
 
 ## 👨‍💻 Engineering Profile
