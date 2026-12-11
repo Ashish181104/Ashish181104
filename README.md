@@ -7,6 +7,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=210&section=header&text=Ashish%20Kumar%20Kashyap&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=ECE%20Undergraduate%20%40%20MNNIT%20Allahabad%20%7C%20RTL%20%E2%80%A2%20VLSI%20%E2%80%A2%20FPGA%20%E2%80%A2%20Embedded&descSize=16&descAlignY=62&descColor=C9D1D9" width="100%" alt="Ashish Kumar Kashyap Banner"/>
 </p>
 
+
 <p align="center">
   <a href="https://github.com/Ashish181104">
     <img src="https://img.shields.io/badge/GitHub-Ashish181104-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
