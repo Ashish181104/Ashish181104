@@ -66,30 +66,26 @@ My work spans the full hardware abstraction stack—from **transistor-level 90nm
 <!--PORTFOLIO:START-->
 | Project | Domain | Architecture & Key Metrics | Access |
 | :--- | :--- | :--- | :---: |
-| **6-Bit Low-Power SAR ADC** | Mixed-Signal VLSI | 90nm CMOS (`GPDK090`) • **1 MS/s** • **37.42 dB SNDR** • **5.92-bit ENOB** • **1.32 µW** | 🔒 Private |
-| **SHA-256 Integrity Accelerator** | Cryptographic RTL | Verilog-2005 • **AXI4-Stream** • FIPS 180-4 Padding • 64-Round Core • Python Golden Ref | 🔒 Private |
+| **6-Bit Low-Power SAR ADC** | Mixed-Signal VLSI | 90nm CMOS (`GPDK090`) • **1 MS/s** • **37.42 dB SNDR** • **5.92-bit ENOB** • **1.32 µW** | [🔗 Repo](https://github.com/Ashish181104/6bit-SAR-ADC-gpdk090) |
 | **AMBA AHB 1M-4S Interconnect** | SoC Bus Architecture | Single-Master / 4-Slave • Address Decoding • Response Mux • FSM Control | [🔗 Repo](https://github.com/Ashish181104/AMBA-AHB-Single-Master-4-Slave-Interconnect) |
 | **Asynchronous Dual-Port RAM** | FPGA Memory / CDC | Independent R/W Clocks • 2-FF Sync • Collision Detection • AXI Handshake | [🔗 Repo](https://github.com/Ashish181104/Dual-port-ram) |
-| **6T CMOS SRAM Bitcell** | Memory VLSI | 90nm `GPDK090` • Read / Write / Hold Stability • Butterfly Curve & SNM | [🔗 Repo](https://github.com/Ashish181104/6T-CMOS-SRAM-gpdk090) |
 | **LPC2138 SPI EEPROM Motor Ctrl** | Bare-Metal Embedded | ARM7TDMI • Bare-Metal C • SPI Non-Volatile Profiles • L293D PWM Actuation | [🔗 Repo](https://github.com/Ashish181104/lpc2138-spi-eeprom-motor-controller) |
 | **Traffic Light Controller** | Digital FSM | Verilog HDL • Parameterized Phase Timers • Vivado Waveform Verified | [🔗 Repo](https://github.com/Ashish181104/Traffic-Light-controller) |
 <!--PORTFOLIO:END-->
 
 <!--BREAKDOWN:START-->
 <details>
-<summary><b>📂 Click to expand uniform architectural breakdowns (All 7 Projects)</b></summary>
+<summary><b>📂 Click to expand uniform architectural breakdowns (All 5 Projects)</b></summary>
 
 <br/>
 
 | Project | Architecture & Implementation | Verification & Metrics |
 | :--- | :--- | :--- |
-| **1. 🔬 6-Bit Low-Power SAR ADC** *(Private)* | Transistor-level 6-bit SAR ADC in `GPDK090` operating at **1 MS/s**. | **37.42 dB SNDR**, **5.92-bit ENOB**, **1.32 µW** power across PVT corners (Spectre / ngspice). |
-| **2. 🔐 SHA-256 Integrity Accelerator** *(Private)* | Streaming Verilog-2005 engine with **FIPS 180-4** padding, 64-round core, and **AXI4-Stream** handshaking. | 256-bit digest comparator validated against Python golden reference vectors. |
-| **3. 🔗 AMBA AHB 1M-4S Interconnect** | Single-master, 4-slave memory-mapped bus with address decoding, read/response muxing, and FSM control. | Verified via self-checking Verilog testbenches across multi-slave transactions. |
-| **4. 🔷 Asynchronous Dual-Port RAM** | Dual-port memory across independent R/W clock domains with 2-FF synchronizers and `valid/ready` handshakes. | Simultaneous same-address collision detection and multi-clock waveform verification. |
-| **5. 🧠 6T CMOS SRAM Bitcell** | Transistor-sized 6T bitcell in Cadence Virtuoso (`GPDK090`) balanced for Read, Write, and Hold modes. | Extracted butterfly curves to quantify Read and Hold **Static Noise Margin (SNM)**. |
-| **6. ⚙️ LPC2138 SPI EEPROM Motor Ctrl** | Bare-metal Embedded C on ARM7TDMI (`LPC2138`) storing motor profiles on SPI EEPROM with L293D PWM drive. | Full hardware-in-the-loop system verification in Proteus VSM. |
-| **7. 🚦 Traffic Light Controller** | Deterministic FSM in Verilog HDL with parameterized phase timing control. | Functional simulation and waveform verification in Xilinx Vivado. |
+| **1. 🔬 6-Bit Low-Power SAR ADC** | Transistor-level 6-bit SAR ADC in `GPDK090` operating at **1 MS/s**. | **37.42 dB SNDR**, **5.92-bit ENOB**, **1.32 µW** power across PVT corners (Spectre / ngspice). |
+| **2. 🔗 AMBA AHB 1M-4S Interconnect** | Single-master, 4-slave memory-mapped bus with address decoding, read/response muxing, and FSM control. | Verified via self-checking Verilog testbenches across multi-slave transactions. |
+| **3. 🔷 Asynchronous Dual-Port RAM** | Dual-port memory across independent R/W clock domains with 2-FF synchronizers and `valid/ready` handshakes. | Simultaneous same-address collision detection and multi-clock waveform verification. |
+| **4. ⚙️ LPC2138 SPI EEPROM Motor Ctrl** | Bare-metal Embedded C on ARM7TDMI (`LPC2138`) storing motor profiles on SPI EEPROM with L293D PWM drive. | Full hardware-in-the-loop system verification in Proteus VSM. |
+| **5. 🚦 Traffic Light Controller** | Deterministic FSM in Verilog HDL with parameterized phase timing control. | Functional simulation and waveform verification in Xilinx Vivado. |
 
 </details>
 <!--BREAKDOWN:END-->
