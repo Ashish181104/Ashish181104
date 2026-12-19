@@ -72,7 +72,7 @@ My work spans the full hardware abstraction stack—from **transistor-level 90nm
 | **Asynchronous Dual-Port RAM** | FPGA Memory / CDC | Independent R/W Clocks • 2-FF Sync • Collision Detection • AXI Handshake | [🔗 Repo](https://github.com/Ashish181104/Dual-port-ram) |
 | **6T CMOS SRAM Bitcell** | Memory VLSI | 90nm `GPDK090` • Read / Write / Hold Stability • Butterfly Curve & SNM | [🔗 Repo](https://github.com/Ashish181104/6T-CMOS-SRAM-gpdk090) |
 | **LPC2138 SPI EEPROM Motor Ctrl** | Bare-Metal Embedded | ARM7TDMI • Bare-Metal C • SPI Non-Volatile Profiles • L293D PWM Actuation | [🔗 Repo](https://github.com/Ashish181104/lpc2138-spi-eeprom-motor-controller) |
-| **Traffic Light Controller** | Digital FSM | Verilog HDL • Parameterized Phase Timers • Vivado Waveform Verified | [🔗 Repo](https://github.com/Ashish181104/Traffic-Light-controller) |
+| **Traffic Light Controller** | Digital FSM | Verilog HDL • Parameterized Phase Timers • Vivado Waveform Verified | 🔒 Private |
 <!--PORTFOLIO:END-->
 
 <!--BREAKDOWN:START-->
@@ -89,7 +89,7 @@ My work spans the full hardware abstraction stack—from **transistor-level 90nm
 | **4. 🔷 Asynchronous Dual-Port RAM** | Dual-port memory across independent R/W clock domains with 2-FF synchronizers and `valid/ready` handshakes. | Simultaneous same-address collision detection and multi-clock waveform verification. |
 | **5. 🧠 6T CMOS SRAM Bitcell** | Transistor-sized 6T bitcell in Cadence Virtuoso (`GPDK090`) balanced for Read, Write, and Hold modes. | Extracted butterfly curves to quantify Read and Hold **Static Noise Margin (SNM)**. |
 | **6. ⚙️ LPC2138 SPI EEPROM Motor Ctrl** | Bare-metal Embedded C on ARM7TDMI (`LPC2138`) storing motor profiles on SPI EEPROM with L293D PWM drive. | Full hardware-in-the-loop system verification in Proteus VSM. |
-| **7. 🚦 Traffic Light Controller** | Deterministic FSM in Verilog HDL with parameterized phase timing control. | Functional simulation and waveform verification in Xilinx Vivado. |
+| **7. 🚦 Traffic Light Controller** *(Private)* | Deterministic FSM in Verilog HDL with parameterized phase timing control. | Functional simulation and waveform verification in Xilinx Vivado. |
 
 </details>
 <!--BREAKDOWN:END-->
